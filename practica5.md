@@ -11,7 +11,17 @@ El objetivo de esta practica es programar un robot con sensor laser y autolocali
 
 Video del mapeo y navegacion:
 
-[![Vídeo mapeo con laser](https://img.youtube.com/vi/NQM_pgSJwIk/0.jpg)](https://youtu.be/NQM_pgSJwIk)
+-Videos Small Laser Mapping Warehouse
+
+[![Vídeo  Small Laser Mapping Warehouse](https://img.youtube.com/vi/NQM_pgSJwIk/0.jpg)](https://youtu.be/NQM_pgSJwIk)
+
+-Video Small Laser Mapping Warehouse Medium Noise
+
+[![Vídeo  Small Laser Mapping Warehouse Medium Noise](https://img.youtube.com/vi/YUgmTS6umUI/0.jpg)](https://youtu.be/YUgmTS6umUI)
+
+-Video Small Laser Mapping Warehouse High Noise
+
+[![Vídeo  Small Laser Mapping Warehouse High Noise](https://img.youtube.com/vi/iqaL727V1dk/0.jpg)](https://youtu.be/iqaL727V1dk)
 
 ---
 
@@ -63,4 +73,4 @@ En cuanto a las pruebas con diferentes niveles de ruido en HAL.getOdom() (mundos
 
 ## Conclusión
 
-El robot consigue recorrer la nave de forma autonoma e ir construyendo un mapa probabilistico en rejilla usando solo el laser y la odometria aplicando Bayes y saturacion para mantener el mapa estable evitando una inercia excesiva. Ademas las pruebas con ruido bajo medio y alto muestran lo sensible que es este metodo a la deriva de la odometria ya que con poco ruido el resultado refleja muy bien el entorno pero cuando aumenta el error de posicon el mapa se empieza a deformar y pierde precision
+El robot consigue recorrer la nave de forma autonoma e ir construyendo un mapa probabilistico en rejilla usando solo el laser y la odometria aplicando Bayes y saturacion para mantener el mapa estable evitando una inercia excesiva. Ademas las pruebas con ruido bajo medio y alto muestran lo sensible que es este metodo , dando resultados un poco peores pero aun asi bastante buenos dentro de lo que cabe, el robot si que es cierto q sobretodo en la prubea de high noise se desvincula un poco de su la posicion considerada y real pero acaban muestreando un mapa que puede ser valido
