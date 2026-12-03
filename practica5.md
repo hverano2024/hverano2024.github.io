@@ -13,15 +13,15 @@ Video del mapeo y navegacion:
 
 -Videos Small Laser Mapping Warehouse
 
-[![Vídeo  Small Laser Mapping Warehouse](https://img.youtube.com/vi/NQM_pgSJwIk/0.jpg)](https://youtu.be/NQM_pgSJwIk)
+[![Vídeo  Small Laser Mapping Warehouse](https://img.youtube.com/vi/q9DA_iiDLo4/0.jpg)](https://youtu.be/q9DA_iiDLo4)
 
 -Video Small Laser Mapping Warehouse Medium Noise
 
-[![Vídeo  Small Laser Mapping Warehouse Medium Noise](https://img.youtube.com/vi/YUgmTS6umUI/0.jpg)](https://youtu.be/YUgmTS6umUI)
+[![Vídeo  Small Laser Mapping Warehouse Medium Noise](https://img.youtube.com/vi/YHIQ6eoAnQc/0.jpg)](https://youtu.be/YHIQ6eoAnQc)
 
 -Video Small Laser Mapping Warehouse High Noise
 
-[![Vídeo  Small Laser Mapping Warehouse High Noise](https://img.youtube.com/vi/iqaL727V1dk/0.jpg)](https://youtu.be/iqaL727V1dk)
+[![Vídeo  Small Laser Mapping Warehouse High Noise](https://img.youtube.com/vi/601_-cC4f8E/0.jpg)](https://youtu.be/601_-cC4f8E)
 
 ---
 
@@ -73,4 +73,4 @@ En cuanto a las pruebas con diferentes niveles de ruido en HAL.getOdom() (mundos
 
 ## Conclusión
 
-El robot consigue recorrer la nave de forma autonoma e ir construyendo un mapa probabilistico en rejilla usando solo el laser y la odometria aplicando Bayes y saturacion para mantener el mapa estable evitando una inercia excesiva. Ademas las pruebas con ruido bajo medio y alto muestran lo sensible que es este metodo , dando resultados un poco peores pero aun asi bastante buenos dentro de lo que cabe, el robot si que es cierto q sobretodo en la prubea de high noise se desvincula un poco de su la posicion considerada y real pero acaban muestreando un mapa que puede ser valido
+El robot consigue recorrer la nave de forma autonoma e ir construyendo un mapa probabilistico en rejilla usando solo el laser y la odometria aplicando Bayes y saturacion para mantener el mapa estable evitando una inercia excesiva. Ademas las pruebas con ruido bajo medio y alto muestran lo sensible que es este metodo ya que sin ruido se mapea bastante bien y preciso el mapa, pero al subir el ruido se hace imposbible ahcer un mapa complejo asi de preciso, en medium todavia hace la silueta con algunos errores pero fatal, y en high ya hace un ampa horrible que no sirve deformado y sin utilidad obviamente, asique mi programa funcion bajo demandas con ruido bajp
