@@ -5,4 +5,5 @@
 * [Práctica 2: Coche Siguelineas](practica2.html)
 * [Práctica 3: Coche Esquiva Obstaculos](practica3.html)
 * [Práctica 4: Taxi_Autonomo_Gpp](practica4.html)
+* [Práctica 5: Robot_Mapeador_Almacen](practica5.html)
 
