@@ -1,27 +1,18 @@
 ---
 layout: page
-title: "Práctica 5: Laser Mapping"
+title: "Práctica 6: Localización Algoritmo MonteCarlo"
 ---
 
-# Práctica 5: Laser Mapping
-
-El objetivo de esta practica es programar un robot con sensor laser y autolocalizacion (HAL.getOdom) para explorar una nave industrial desconocida y construir un mapa de ocupacion probabilistico en forma de rejilla aplicando el modelo sensorial Bayes y una saturacion de probabilidades
+# Práctica 6: Localización Algoritmo MonteCarlo
 
 ## Vídeo Demostrativo
 
-Video del mapeo y navegacion:
+Video de la localizacion
 
--Videos Small Laser Mapping Warehouse
+-Videos Localizacion
 
-[![Vídeo  Small Laser Mapping Warehouse](https://img.youtube.com/vi/q9DA_iiDLo4/0.jpg)](https://youtu.be/q9DA_iiDLo4)
+[![Vídeo](https://img.youtube.com/vi/8wtVIEqVwDk/0.jpg)](https://youtu.be/8wtVIEqVwDk)
 
--Video Small Laser Mapping Warehouse Medium Noise
-
-[![Vídeo  Small Laser Mapping Warehouse Medium Noise](https://img.youtube.com/vi/YHIQ6eoAnQc/0.jpg)](https://youtu.be/YHIQ6eoAnQc)
-
--Video Small Laser Mapping Warehouse High Noise
-
-[![Vídeo  Small Laser Mapping Warehouse High Noise](https://img.youtube.com/vi/601_-cC4f8E/0.jpg)](https://youtu.be/601_-cC4f8E)
 
 ---
 ## Enfoque de la solución y datos obtenidos
