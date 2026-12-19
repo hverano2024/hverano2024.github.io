@@ -23,7 +23,7 @@ La navegación reutiliza la de la práctica 1, simplificada a dos estados: AVANZ
 
 Estas son las funciones más importantes:
 
-- particulas_aleatoria elige un píxel al azar del mapa hasta encontrar uno de suelo (valor mayor que 0.5), lo convierte a coordenadas del mundo y le da una orientación aleatoria creo la población inicial, que queda repartida de forma uniforme por toda la casa
+• particulas_aleatoria elige un píxel al azar del mapa hasta encontrar uno de suelo (valor mayor que 0.5), lo convierte a coordenadas del mundo y le da una orientación aleatoria creo la población inicial, que queda repartida de forma uniforme por toda la casa
 
 • es_libre convierte una posición del mundo a píxel con comprueba que no se sale de la imagen y devuelve si ese píxel es suelo o pared
 
